@@ -6,6 +6,8 @@ import About from "./pages/About"; // About page
 import FileExplorer from "./pages/FileExplorer";
 import ProjectCard from "./components/ProjectCard";
 import Projects from "./pages/Projects";
+import BlogPage from "./pages/BlogPage";
+import MediumBlogs from "./pages/MediumBlogs";
 
 function App() {
   const [time, setTime] = useState(new Date());
@@ -46,7 +48,7 @@ function App() {
   ];
 
   return (
-    <div className="flex flex-col bg-gray-800 items-center min-h-screen">
+    <div className="flex flex-col bg-gray-800 items-center h-screen overflow-hidden">
       {/* Top Logo */}
       <div className="w-9/12 flex items-center justify-between px-6 py-4">
         <span>
@@ -87,11 +89,13 @@ function App() {
       </div>
 
       {/* Main Content */}
-      <div className="w-9/12 overflow-y-auto flex-1">
+      <div className="w-9/12 overflow-y-auto flex-1 py-[20px]">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route path="/blogs" element={<Projects />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/blogs" element={<BlogPage />} />
+          <Route path="/life" element={<MediumBlogs />} />
           {/* Add other routes here */}
         </Routes>
       </div>

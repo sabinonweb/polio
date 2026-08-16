@@ -1,6 +1,6 @@
 import BookBar from "./BookBar";
 
-export default function Bookshelf({ title, books }) {
+export default function BookShelf({ title, books }) {
   return (
     <div className="mb-16">
       <h2 className="text-green-400 tracking-widest mb-6 uppercase text-sm">

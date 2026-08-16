@@ -1,4 +1,4 @@
-import Bookshelf from "../components/Bookshelf";
+import BookShelf from "../components/BookShelf";
 import { books } from "../data/books";
 
 export default function ReadingList() {
@@ -21,11 +21,11 @@ export default function ReadingList() {
 
       {/* Right Side */}
       <div className="md:w-2/3 space-y-14">
-        <Bookshelf title="Currently Reading" books={books.reading} />
+        <BookShelf title="Currently Reading" books={books.reading} />
 
-        <Bookshelf title="Books Read" books={books.read} />
+        <BookShelf title="Books Read" books={books.read} />
 
-        <Bookshelf title="Want To Read" books={books.wantToRead} />
+        <BookShelf title="Want To Read" books={books.wantToRead} />
       </div>
     </div>
   );

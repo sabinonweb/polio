@@ -8,6 +8,8 @@ import ProjectCard from "./components/ProjectCard";
 import Projects from "./pages/Projects";
 import BlogPage from "./pages/BlogPage";
 import MediumBlogs from "./pages/MediumBlogs";
+import ReadingList from "./pages/ReadingList";
+import HangingPhotos from "./pages/HangingPhotos";
 
 function App() {
   const [time, setTime] = useState(new Date());
@@ -95,7 +97,8 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/blogs" element={<BlogPage />} />
-          <Route path="/life" element={<MediumBlogs />} />
+          <Route path="/experiences" element={<HangingPhotos />} />
+          <Route path="/life" element={<ReadingList />} />
           {/* Add other routes here */}
         </Routes>
       </div>
